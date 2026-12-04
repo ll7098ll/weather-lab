@@ -1,12 +1,62 @@
+<div align="center">
+
+![날씨 연구소 · Weather Lab Banner](./docs/assets/banner.svg)
+
 # 날씨 연구소 · Weather Lab
 
-**손끝으로 만나는 3D 과학 실험실**
+**초등 5학년 과학 「날씨와 우리 생활」 온도·습도·기압·해륙풍 3D 가상 실험실**  
+*Interactive 3D Meteorology Virtual Lab — Humidity, Condensation, Pressure & Wind*
 
-초등학교 5학년의 「날씨와 우리 생활」 학습을 돕는 웹 앱입니다. 온도·습도·기압·열의 양을 직접 바꾸면서 날씨 현상을 관찰하고, 발견한 내용을 관찰 노트에 남길 수 있습니다.
+![JavaScript](https://img.shields.io/badge/JavaScript-ESM_3D_Lab-0284C7?style=flat-square&logo=javascript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-Atmosphere_Sim-0EA5E9?style=flat-square&logo=threedotjs&logoColor=white) ![Grade](https://img.shields.io/badge/Grade-초등_5학년_날씨-0F766E?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-0284C7?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284C7?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/weather-lab/)
 
-HTML, CSS, JavaScript와 Three.js로 만든 정적 사이트이며, 로그인이나 외부 API 키 없이 실행됩니다.
+[🌐 라이브 데모](https://ll7098ll.github.io/weather-lab/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
 
-![모래와 물의 온도 차에 따른 공기 순환 실험](docs/images/airflow.jpg)
+</div>
+
+---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="이슬 · 안개 · 구름 생성 응결 시뮬레이션" />
+      <strong>이슬 · 안개 · 구름 생성 응결 시뮬레이션</strong><br/><br/>
+      포화 수증기량과 노점 온도 원리를 반영해 온도와 습도 변화에 따른 응결 현상을 3D 입자로 시각화합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="모래와 물의 비열 차 · 해륙풍 3D 순환" />
+      <strong>모래와 물의 비열 차 · 해륙풍 3D 순환</strong><br/><br/>
+      낮과 밤의 지면·해수면 온도 차가 기압 차와 바람의 방향을 만드는 과정을 3D 공기 입자 흐름으로 관찰합니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="실시간 물리 모델 & 기상 계측 UI" />
+      <strong>실시간 물리 모델 & 기상 계측 UI</strong><br/><br/>
+      온도계·습도계·기압계 계측 값을 실시간으로 확인하며 변인 통제 실험을 안전하게 반복할 수 있습니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="교사용 가이드 & 무설치 웹 즉시 접근" />
+      <strong>교사용 가이드 & 무설치 웹 즉시 접근</strong><br/><br/>
+      별도 설치나 로그인 없이 교실 스마트기기에서 바로 실행하며 관찰 노트에 발견 내용을 정리합니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![날씨 연구소 · Weather Lab Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 실험 소개
 

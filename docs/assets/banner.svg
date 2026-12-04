@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none" role="img" aria-label="날씨 연구소 · Weather Lab Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1117"/>
+      <stop offset="55%" stop-color="#151822"/>
+      <stop offset="100%" stop-color="#1B1F2E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="14%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#dotgrid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Left Brand Logo Mark -->
+  <g transform="translate(56, 68)">
+    <rect width="72" height="72" rx="18" fill="#151822"/>
+    <rect x="1" y="1" width="70" height="70" rx="17" stroke="#0284C7" stroke-opacity="0.38" stroke-width="1.8"/>
+    
+    <circle cx="36" cy="36" r="15" fill="#0284C7" fill-opacity="0.22" stroke="#0284C7" stroke-width="2.2"/>
+    <ellipse cx="36" cy="36" rx="26" ry="9.5" transform="rotate(-24 36 36)" stroke="#38BDF8" stroke-width="2.2"/>
+    <circle cx="51" cy="24" r="3.5" fill="#38BDF8"/>
+    <circle cx="36" cy="36" r="5" fill="#F8FAFC"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(148, 74)">
+    <text x="0" y="34" fill="#F8FAFC" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-0.02em">날씨 연구소 · Weather Lab</text>
+    <rect x="510" y="9" width="104" height="24" rx="12" fill="#0284C7" fill-opacity="0.18" stroke="#0284C7" stroke-opacity="0.5"/>
+    <text x="562" y="25" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">초5 과학 · 기상</text>
+    <text x="0" y="66" fill="#A1A1AA" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="16.5" font-weight="500">온도·습도·기압·열량을 직접 조절해 이슬·안개·구름·해륙풍 원리를 관찰하는 3D 기상 실험실</text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g transform="translate(56, 188)" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="174" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="17" cy="18" r="4" fill="#0284C7"/>
+    <text x="29" y="22.5" fill="#E4E4E7">이슬·안개·구름 응결</text>
+    <rect x="184" y="0" width="162" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="201" cy="18" r="4" fill="#38BDF8"/>
+    <text x="213" y="22.5" fill="#E4E4E7">고기압·저기압 기류</text>
+    <rect x="356" y="0" width="135" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="373" cy="18" r="4" fill="#10B981"/>
+    <text x="385" y="22.5" fill="#E4E4E7">해륙풍 3D 순환</text>
+    <rect x="501" y="0" width="132" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="518" cy="18" r="4" fill="#F59E0B"/>
+    <text x="530" y="22.5" fill="#E4E4E7">관찰 노트 내장</text>
+  </g>
+
+  <!-- Footer Tech Meta -->
+  <text x="56" y="268" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="11.5">JavaScript ES Modules · Three.js · Atmospheric Physics · Static Web</text>
+
+  <!-- Right Stylized Preview Card -->
+  <g transform="translate(812, 46)">
+    
+    <rect width="332" height="228" rx="14" fill="#1C1E26" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <rect width="332" height="28" rx="14" fill="#252834"/>
+    <rect y="14" width="332" height="14" fill="#252834"/>
+    <circle cx="16" cy="14" r="3.5" fill="#FF5F56"/>
+    <circle cx="28" cy="14" r="3.5" fill="#FFBD2E"/>
+    <circle cx="40" cy="14" r="3.5" fill="#27C93F"/>
+    <rect x="104" y="8" width="124" height="12" rx="6" fill="#14161D"/>
+    <text x="166" y="17" fill="#A1A1AA" font-family="'JetBrains Mono', monospace" font-size="8" text-anchor="middle">/weather-lab/3d</text>
+    <rect x="12" y="38" width="214" height="178" rx="8" fill="#11131A" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <ellipse cx="119" cy="126" rx="76" ry="30" stroke="#0284C7" stroke-opacity="0.35" stroke-dasharray="4 3"/>
+    <ellipse cx="119" cy="126" rx="54" ry="54" stroke="#38BDF8" stroke-opacity="0.22"/>
+    <circle cx="119" cy="126" r="34" fill="#0284C7" fill-opacity="0.20" stroke="#0284C7" stroke-width="2"/>
+    <path d="M85 126 Q119 102 153 126 Q119 150 85 126Z" stroke="#38BDF8" stroke-width="1.4" fill="none"/>
+    <circle cx="176" cy="108" r="7" fill="#10B981"/>
+    <line x1="119" y1="68" x2="119" y2="184" stroke="#FFFFFF" stroke-opacity="0.16" stroke-dasharray="3 3"/>
+    <rect x="20" y="190" width="90" height="18" rx="5" fill="#1E212B"/>
+    <text x="30" y="202" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="8.5">3D WebGL · 60fps</text>
+    <rect x="234" y="38" width="86" height="178" rx="8" fill="#161822" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="242" y="48" width="70" height="8" rx="3" fill="#2D3140"/>
+    <rect x="242" y="64" width="70" height="28" rx="5" fill="#222532"/>
+    <rect x="248" y="78" width="52" height="5" rx="2.5" fill="#0284C7"/>
+    <rect x="242" y="100" width="70" height="28" rx="5" fill="#222532"/>
+    <rect x="248" y="114" width="38" height="5" rx="2.5" fill="#38BDF8"/>
+    <rect x="242" y="136" width="70" height="28" rx="5" fill="#222532"/>
+    <rect x="248" y="150" width="46" height="5" rx="2.5" fill="#10B981"/>
+    <rect x="242" y="176" width="70" height="30" rx="6" fill="#0284C7" fill-opacity="0.22" stroke="#0284C7" stroke-opacity="0.6"/>
+    <text x="277" y="194" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700" text-anchor="middle">SIMULATE</text>
+  </g>
+</svg>
