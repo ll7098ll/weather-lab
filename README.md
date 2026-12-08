@@ -9,7 +9,7 @@
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ESM_3D_Lab-0284C7?style=flat-square&logo=javascript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-Atmosphere_Sim-0EA5E9?style=flat-square&logo=threedotjs&logoColor=white) ![Grade](https://img.shields.io/badge/Grade-초등_5학년_날씨-0F766E?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-0284C7?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284C7?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/weather-lab/)
 
-[🌐 라이브 데모](https://ll7098ll.github.io/weather-lab/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[🌐 라이브 데모](https://ll7098ll.github.io/weather-lab/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#빠른-시작) · [📁 프로젝트 구조](#파일-구조)
 
 </div>
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -56,8 +56,6 @@
 
 ---
 
-## 📖 상세 안내 및 가이드
-
 ## 실험 소개
 
 | 실험 | 바꿀 수 있는 조건 | 관찰할 내용 |
@@ -66,7 +64,7 @@
 | 고기압과 저기압 | 두 지역의 기압과 온도 | 기압 차에 따른 흐름, 같은 부피에서의 공기 밀도와 입자 운동 |
 | 모래 · 물 · 바람 | 가열·냉각, 같은 시간 동안 주고받는 열의 양 | 비열에 따른 온도 변화, 해풍·육풍의 개념 |
 
-## 주요 기능
+## 🌦️ 세부 실험 기능
 
 - 3D 모형 회전·확대·축소, 정면·기본 시점, 전체 화면
 - 이슬·안개·구름의 생성과 사라짐을 단계별로 보여 주는 9초 재생
